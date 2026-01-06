@@ -1,0 +1,2 @@
+/usr/bin/ar qc libserialport.a CMakeFiles/serialport.dir/src/serial.c.o CMakeFiles/serialport.dir/src/serialpp.cpp.o
+/usr/bin/ranlib libserialport.a

@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/cpp_example.dir/examples/cpp_example.cpp.o -o cpp_example  libserialport.a 

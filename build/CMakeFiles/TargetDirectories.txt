@@ -1,0 +1,5 @@
+/home/gwh/project/serial_lib/build/CMakeFiles/serialport.dir
+/home/gwh/project/serial_lib/build/CMakeFiles/c_example.dir
+/home/gwh/project/serial_lib/build/CMakeFiles/cpp_example.dir
+/home/gwh/project/serial_lib/build/CMakeFiles/edit_cache.dir
+/home/gwh/project/serial_lib/build/CMakeFiles/rebuild_cache.dir
